@@ -12,4 +12,4 @@ To work on the iOS version Quick N' Easy project, you should install the followi
     * Cocoapods is a dependency manager used to work with the Firebase dependencies for Swift
 
 #### Opening the project
-The project should be opened by double-clicking the **quickneasy.xcworkspace** file, located in the root directory of the project on your local computer.
+The project should be opened by double-clicking the **quickneasy.xcworkspace** file. The .xcworkspace file should be located in the root directory of the project on your local computer.
