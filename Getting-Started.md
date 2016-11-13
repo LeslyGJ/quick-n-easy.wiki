@@ -18,7 +18,7 @@ To work on the iOS version Quick N' Easy project, you should install the followi
     1. In the same directory as the **Podfile**, run `pod install`
     2. This may take a while depending on your internet connection, so please be patient
       1. You can add the `--verbose` option if you want to see the progress of the command
-    3. The .xcworkspace should now be generated and the project pods should be installed
+    3. The .xcworkspace file should now be generated and the project pods should be installed
 
 #### Opening the project
 The project should be opened by double-clicking the **quickneasy.xcworkspace** file. The .xcworkspace file should be located in the root directory of the project on your local computer.
